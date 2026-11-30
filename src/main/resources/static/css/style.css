@@ -1,0 +1,5 @@
+body { background: #f5f7fb; }
+.card { border: 0; border-radius: 12px; }
+.card-header { background: #fff; border-bottom: 1px solid #e8edf3; }
+table { font-size: .9rem; }
+.form-label { font-weight: 500; }
